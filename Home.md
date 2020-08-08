@@ -1,7 +1,7 @@
 # Welcome to the Clone-Drone-Save-Editor wiki!
 
 ## Download the program
-Head over to https://github.com/CodexOne03/Clone-Drone-Save-Editor/releases, download the latest version of the program and run it.
+Head over to https://github.com/CodexOne03/Clone-Drone-Save-Editor/releases, download the latest version of the program, extract it and run it.
 
 ## Edit a file
 To edit a file you'll first need to know where it is located.
